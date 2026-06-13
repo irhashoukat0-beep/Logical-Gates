@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOT Gate Simulator | LogicSim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">LogicSim</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="truthtable.html">Truth Tables</a></li>
+            <li><a href="circuit.html">Builder</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h2 class="section-title">NOT Gate Simulation</h2>
+        
+        <div class="simulator-container" id="gate-simulator" data-gate="not">
+            <p>Click the circular input to toggle its state (0 or 1).</p>
+            <div class="circuit" style="margin-top: 50px;">
+                <div class="inputs">
+                    <div class="input-node">
+                        <button class="sim-btn" id="btn-a">0</button>
+                        <div class="line"></div>
+                    </div>
+                </div>
+                
+                <div class="gate-svg-container">
+                    <svg viewBox="0 0 100 100">
+                        <line x1="0" y1="50" x2="20" y2="50"/>
+                        <polygon points="20,20 70,50 20,80" />
+                        <circle cx="75" cy="50" r="5" />
+                        <line x1="80" y1="50" x2="100" y2="50"/>
+                    </svg>
+                </div>
+                
+                <div class="output-wrapper" style="position:relative;">
+                    <div class="line" style="left:-50px; right:auto;"></div>
+                    <div class="output-node glow-active" id="out-res">1</div>
+                </div>
+            </div>
+        </div>
+
+        <h3 style="text-align: center; margin-bottom: 20px;">NOT Gate Truth Table</h3>
+        <table class="truth-table" style="max-width: 400px;">
+            <thead>
+                <tr>
+                    <th>Input A</th>
+                    <th>Output (A')</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                <tr><td>1</td><td>0</td></tr>
+            </tbody>
+        </table>
+
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p>&copy; 2026 Digital Logic Gates Simulator. Designed by Eman Fatima.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truth Tables | LogicSim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .tables-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .table-card {
+            background-color: var(--panel-bg);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(102, 252, 241, 0.2);
+            transition: transform 0.3s;
+        }
+        .table-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--cyan-glow);
+        }
+        .table-card h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--white);
+            border-bottom: 2px solid var(--neon-blue);
+            padding-bottom: 10px;
+            display: inline-block;
+            width: 100%;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        th, td {
+            padding: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        th {
+            color: var(--neon-blue);
+            font-family: 'Orbitron', sans-serif;
+        }
+        td {
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">LogicSim</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="truthtable.html" class="active">Truth Tables</a></li>
+            <li><a href="circuit.html">Builder</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h2 class="section-title">All Truth Tables</h2>
+        
+        <div class="tables-grid">
+            <div class="table-card">
+                <h3>AND Gate</h3>
+                <table>
+                    <tr><th>A</th><th>B</th><th>Output</th></tr>
+                    <tr><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>1</td><td>0</td></tr>
+                    <tr><td>1</td><td>0</td><td>0</td></tr>
+                    <tr><td>1</td><td>1</td><td style="color:var(--neon-blue);">1</td></tr>
+                </table>
+            </div>
+
+            <div class="table-card">
+                <h3>OR Gate</h3>
+                <table>
+                    <tr><th>A</th><th>B</th><th>Output</th></tr>
+                    <tr><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>1</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>1</td><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>1</td><td>1</td><td style="color:var(--neon-blue);">1</td></tr>
+                </table>
+            </div>
+
+            <div class="table-card">
+                <h3>NOT Gate</h3>
+                <table>
+                    <tr><th>A</th><th>Output</th></tr>
+                    <tr><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>1</td><td>0</td></tr>
+                </table>
+            </div>
+
+            <div class="table-card">
+                <h3>NAND Gate</h3>
+                <table>
+                    <tr><th>A</th><th>B</th><th>Output</th></tr>
+                    <tr><td>0</td><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>0</td><td>1</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>1</td><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>1</td><td>1</td><td>0</td></tr>
+                </table>
+            </div>
+
+            <div class="table-card">
+                <h3>NOR Gate</h3>
+                <table>
+                    <tr><th>A</th><th>B</th><th>Output</th></tr>
+                    <tr><td>0</td><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>0</td><td>1</td><td>0</td></tr>
+                    <tr><td>1</td><td>0</td><td>0</td></tr>
+                    <tr><td>1</td><td>1</td><td>0</td></tr>
+                </table>
+            </div>
+
+            <div class="table-card">
+                <h3>XOR Gate</h3>
+                <table>
+                    <tr><th>A</th><th>B</th><th>Output</th></tr>
+                    <tr><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>1</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>1</td><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>1</td><td>1</td><td>0</td></tr>
+                </table>
+            </div>
+
+            <div class="table-card">
+                <h3>XNOR Gate</h3>
+                <table>
+                    <tr><th>A</th><th>B</th><th>Output</th></tr>
+                    <tr><td>0</td><td>0</td><td style="color:var(--neon-blue);">1</td></tr>
+                    <tr><td>0</td><td>1</td><td>0</td></tr>
+                    <tr><td>1</td><td>0</td><td>0</td></tr>
+                    <tr><td>1</td><td>1</td><td style="color:var(--neon-blue);">1</td></tr>
+                </table>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p>&copy; 2026 Digital Logic Gates Simulator. Designed by Eman Fatima.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

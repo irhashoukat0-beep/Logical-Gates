@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circuit Builder | LogicSim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .builder-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            background-color: var(--panel-bg);
+            padding: 50px 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(102, 252, 241, 0.2);
+            text-align: center;
+        }
+
+        .builder-col {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        select.builder-select {
+            padding: 12px 20px;
+            font-size: 1.2rem;
+            font-family: 'Orbitron', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--neon-blue);
+            border: 2px solid var(--neon-blue);
+            border-radius: 10px;
+            outline: none;
+            cursor: pointer;
+            text-align: center;
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+        }
+        select.builder-select:focus {
+            box-shadow: 0 0 15px rgba(102, 252, 241, 0.5);
+        }
+
+        .arrow-icon {
+            font-size: 2rem;
+            color: var(--text-main);
+        }
+
+        .output-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 4px solid var(--text-main);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            font-family: 'Orbitron', sans-serif;
+            transition: all 0.3s;
+        }
+        
+        .output-circle.glow-active {
+            border-color: var(--white);
+            color: var(--white);
+            background-color: var(--cyan-glow);
+            box-shadow: 0 0 30px var(--cyan-glow), inset 0 0 10px var(--white);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">LogicSim</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="truthtable.html">Truth Tables</a></li>
+            <li><a href="circuit.html" class="active">Builder</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <section class="section">
+        <h2 class="section-title">Simple Circuit Builder</h2>
+        <p style="text-align: center; margin-bottom: 40px; color: var(--text-main);">Select two input values and a logic gate to see the desired output in real-time.</p>
+        
+        <div id="circuit-builder" class="builder-container">
+            <div class="builder-col">
+                <select id="cb-in1" class="builder-select">
+                    <option value="0">Input A: 0</option>
+                    <option value="1">Input A: 1</option>
+                </select>
+                <select id="cb-in2" class="builder-select">
+                    <option value="0">Input B: 0</option>
+                    <option value="1">Input B: 1</option>
+                </select>
+            </div>
+
+            <i class="fas fa-long-arrow-alt-right arrow-icon" style="margin: 0 10px;"></i>
+
+            <div class="builder-col">
+                <select id="cb-gate" class="builder-select">
+                    <option value="and">AND Gate</option>
+                    <option value="or">OR Gate</option>
+                    <option value="nand">NAND Gate</option>
+                    <option value="nor">NOR Gate</option>
+                    <option value="xor">XOR Gate</option>
+                    <option value="xnor">XNOR Gate</option>
+                </select>
+            </div>
+
+            <i class="fas fa-long-arrow-alt-right arrow-icon" style="margin: 0 10px;"></i>
+
+            <div class="builder-col">
+                <div id="cb-out" class="output-circle">0</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p>&copy; 2026 Digital Logic Gates Simulator. Designed by Eman Fatima.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
